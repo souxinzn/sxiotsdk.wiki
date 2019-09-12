@@ -114,7 +114,7 @@ public class OnSDKStatusChange implements OnStatusChangeListener {
 @end
 ```
 
-# 不同页面状态监听
+## 不同页面状态监听
 
 也可以通过不同页面的 *ViewController* 实现 *OnStatusChangeListener* 协议来接收SDK设备状态变化
 
