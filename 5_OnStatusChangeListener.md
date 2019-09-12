@@ -2,6 +2,8 @@
 
 # Android 实现示例
 
+## 推荐使用EventBus管理状态通知，示例如下
+
 ```Java
 public class OnSDKStatusChange implements OnStatusChangeListener {
 
@@ -56,6 +58,8 @@ public class OnSDKStatusChange implements OnStatusChangeListener {
 
 # iOS 实现示例
 
+## 可通过统一调用，并结合广播来管理状态，示例如下
+
 - SXControlLogicCenter.h
 ```Objective-C
 @interface SXControlLogicCenter : NSObject <OnStatusChangeListener>
@@ -105,4 +109,6 @@ public class OnSDKStatusChange implements OnStatusChangeListener {
 
 @end
 ```
+
+# 也可以通过不同页面的*Control*实现*OnStatusChangeListener*协议来接收SDK设备状态变化
 
