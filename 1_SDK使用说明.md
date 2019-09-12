@@ -8,13 +8,15 @@ SXIoTSDK.setOnStatusChangeListener(new OnSDKStatusChange());
 ```Java
 import com.boneylink.sxiotsdk.SXIoTSDK;
 ```
-
 其中 *OnSDKStatusChange* 为继承 *com.boneylink.sxiotsdk.listener.OnStatusChangeListener* 的类，接口中包含设备状态回调等函数，具体实现查看 [OnStatusChangeListener](5_OnStatusChangeListener)
 
-更多调用：
+# iOS 初始化
+
+
+# 更多调用
 
 - [DataClient 数据客户端](2_DataClient-数据客户端) 用来获取及保存设备、房间、家庭等相关数据
 
-- [DeviceClient 设备客户端](3_DeviceClient-设备客户端)用来调用设备通用接口
+- [DeviceClient 设备客户端](3_DeviceClient-设备客户端) 用来调用设备通用接口
 
-- [XXXHelper 设备控制工具类](4_XXXHelper-设备控制工具类)不同的设备可以通过工具类控制设备
+- [XXXHelper 设备控制工具类](4_XXXHelper-设备控制工具类) 不同的设备可以通过工具类控制设备
