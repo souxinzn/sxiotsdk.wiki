@@ -20,7 +20,7 @@ import com.boneylink.sxiotsdk.SXIoTSDK;
 ```Objective-C
 #import "SXIoTSDK.h"
 ```
-* SXControlLogicCenter* 为实现 *OnStatusChangeListener* 协议的单例类，协议中包含SDK状态回调等函数，具体实现查看 [OnStatusChangeListener](5_OnStatusChangeListener)
+*SXControlLogicCenter* 为实现 *OnStatusChangeListener* 协议的单例类，协议中包含SDK状态回调等函数，具体实现查看 [OnStatusChangeListener](5_OnStatusChangeListener)
 
 # 更多调用
 
