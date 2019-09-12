@@ -8,6 +8,9 @@
 |onScanedLocalGateway|内网扫描网关时返回内网网关列表|List\<GatewayInfo\><br/>NSArray\<GatewayInfo*\>*|扫描到的网关列表|
 |onDevsStatusChange|设备状态改变回调，在控制完设备后不同设备会对应不同的状态键值对，详细见[设备状态说明](设备状态)|List\<DeviceInfo\><br/>NSArray\<DeviceInfo*\>*|状态变化的设备列表|
 |||LongSparseArray\<Map\<String, Object\>\><br/>NSDictionary\<NSNumber *,NSDictionary\<NSString *,id\> *\>*|状态变化的具体内容，以设备的*device_id*来索引到对应的状态Map|
+|onDevCtrlError|设备控制出现异常时回调|DeviceInfo|控制出现错误的设备信息|
+|||String|返回的对应错误码|
+|||String|返回的对应错误信息|
 
 # Android 实现示例
 
