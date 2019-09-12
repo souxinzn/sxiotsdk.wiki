@@ -116,5 +116,16 @@ public class OnSDKStatusChange implements OnStatusChangeListener {
 
 # 不同页面状态监听
 
-也可以通过不同页面的*Control*实现*OnStatusChangeListener*协议来接收SDK设备状态变化
+也可以通过不同页面的 *ViewController* 实现 *OnStatusChangeListener* 协议来接收SDK设备状态变化
 
+- 在 *ViewController* 实现 *OnStatusChangeListener* 协议
+- 在 *ViewController* 的viewWillAppear中调用回调注入，示例如下：
+```Objective-C
+- (void)viewWillAppear:(BOOL)animated {
+    [super viewWillAppear:animated];
+    
+    [SXIoTSDK setOnStatusChangeListener:self];
+    
+    //...
+}
+```
