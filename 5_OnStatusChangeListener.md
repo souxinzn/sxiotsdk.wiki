@@ -56,5 +56,53 @@ public class OnSDKStatusChange implements OnStatusChangeListener {
 
 # iOS 实现示例
 
+- SXControlLogicCenter.h
 ```Objective-C
+@interface SXControlLogicCenter : NSObject <OnStatusChangeListener>
+
++ (instancetype)sharedInstance;
+
+@end
 ```
+
+- SXControlLogicCenter.m
+```Objective-C
+@implementation SXControlLogicCenter
+
++ (instancetype)sharedInstance {
+    static SXControlLogicCenter *control = nil;
+    static dispatch_once_t onceToken;
+    dispatch_once(&onceToken, ^{
+        control = SXControlLogicCenter.new;
+    });
+    return control;
+}
+
+- (void)handleGatewayStateChange:(CacheGateway *)cacheGateway {
+    NSLog(@"==linxin==网关状态改变：%@", cacheGateway);
+}
+
+- (void)onDevStatusChange:(DeviceInfo *)deviceInfo params:(NSDictionary<NSString *,id> *)params {
+    NSLog(@"设备状态改变了：%@，带了参数：%@", deviceInfo, params);
+}
+
+- (void)onDevsStatusChange:(NSArray<DeviceInfo *> *)deviceInfoList params:(NSDictionary<NSNumber *,NSDictionary<NSString *,id> *> *)params {
+    NSLog(@"设备列表状态改变了：%@，带了参数：%@", deviceInfoList, params);
+}
+
+- (void)onScanedLocalGateway:(NSArray<GateWayInfo *> *)gateWayInfos {
+    if (gateWayInfos != nil && gateWayInfos.count > 0) {
+        NSLog(@"找到内网网关了");
+        [DataClient addGatewayInfo:gateWayInfos];
+    } else {
+        NSLog(@"没找到内网网关");
+    }
+}
+
+- (void)onDevCtrlError:(DeviceInfo *)deviceInfo code:(NSString *)resultCode msg:(NSString *)resultMsg {
+    NSLog(@"设备控制异常，错误代码：%@，错误信息：%@", resultCode, resultMsg);
+}
+
+@end
+```
+
