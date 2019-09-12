@@ -1,17 +1,26 @@
 # Android 初始化
 在Application中的onCreate回调函数中加入以下代码
 ```Java
-SXIoTSDK.init(this, "appId123123", "appsecret123123");
+SXIoTSDK.init(this, "appId", "appsecret");
 SXIoTSDK.setOnStatusChangeListener(new OnSDKStatusChange());
 ```
 其中SXIoTSDK为sdk的主类，引入如下：
 ```Java
 import com.boneylink.sxiotsdk.SXIoTSDK;
 ```
-其中 *OnSDKStatusChange* 为继承 *com.boneylink.sxiotsdk.listener.OnStatusChangeListener* 的类，接口中包含设备状态回调等函数，具体实现查看 [OnStatusChangeListener](5_OnStatusChangeListener)
+*OnSDKStatusChange* 为继承 *com.boneylink.sxiotsdk.listener.OnStatusChangeListener* 的类，接口中包含SDK状态回调等函数，具体实现查看 [OnStatusChangeListener](5_OnStatusChangeListener)
 
 # iOS 初始化
-
+在AppDelegate的*application*中添加以下代码
+```Objective-C
+[SXIoTSDK initial:@"appId" appSecret:@"appsecret" callback:^(int code) {}];
+[SXIoTSDK setOnStatusChangeListener:[SXControlLogicCenter sharedInstance]];
+```
+其中SXIoTSDK为sdk的主类，引入如下：
+```Objective-C
+#import "SXIoTSDK.h"
+```
+* SXControlLogicCenter* 为实现 *OnStatusChangeListener* 协议的单例类，协议中包含SDK状态回调等函数，具体实现查看 [OnStatusChangeListener](5_OnStatusChangeListener)
 
 # 更多调用
 
