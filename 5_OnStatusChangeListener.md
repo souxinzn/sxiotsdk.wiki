@@ -1,11 +1,23 @@
+- [接口回调函数说明](#%e6%8e%a5%e5%8f%a3%e5%9b%9e%e8%b0%83%e5%87%bd%e6%95%b0%e8%af%b4%e6%98%8e)
+  - [handleGatewayStateChange](#handlegatewaystatechange)
+  - [onScanedLocalGateway](#onscanedlocalgateway)
+  - [onDevsStatusChange](#ondevsstatuschange)
+  - [onDevCtrlError](#ondevctrlerror)
+- [Android 实现示例](#android-%e5%ae%9e%e7%8e%b0%e7%a4%ba%e4%be%8b)
+  - [统一调用](#%e7%bb%9f%e4%b8%80%e8%b0%83%e7%94%a8)
+- [iOS 实现示例](#ios-%e5%ae%9e%e7%8e%b0%e7%a4%ba%e4%be%8b)
+  - [统一调用](#%e7%bb%9f%e4%b8%80%e8%b0%83%e7%94%a8-1)
+  - [不同页面状态监听](#%e4%b8%8d%e5%90%8c%e9%a1%b5%e9%9d%a2%e7%8a%b6%e6%80%81%e7%9b%91%e5%90%ac)
+
 > sdk状态回调
 
-# 接口说明
+# 接口回调函数说明
 
 ## handleGatewayStateChange
 > 网关状态变更回调
 
-### 参数列表
+- 参数列表
+
 |参数名|Android参数类型|iOS参数类型|参数说明|
 |-|-|-|-|
 |cacheGateway|CacheGateway|CacheGateway*|在状态变化后SDK会第一时间缓存网关状态，这里返回的是最新缓存的网关状态|
@@ -13,7 +25,8 @@
 ## onScanedLocalGateway
 > 内网扫描网关时返回内网网关列表
 
-### 参数列表
+- 参数列表
+
 |参数名|Android参数类型|iOS参数类型|参数说明|
 |-|-|-|-|
 |list|List\<GatewayInfo\>|NSArray\<GatewayInfo*\>*|扫描到的网关列表|
@@ -21,7 +34,8 @@
 ## onDevsStatusChange
 > 设备状态改变回调，在控制完设备后不同设备会对应不同的状态键值对，详细见[设备状态说明](设备状态)
 
-### 参数列表
+- 参数列表
+
 |参数名|Android参数类型|iOS参数类型|参数说明|
 |-|-|-|-|
 |list|List\<DeviceInfo\>|NSArray\<DeviceInfo*\>*|状态变化的设备列表
@@ -30,7 +44,8 @@
 ## onDevCtrlError
 > 设备控制出现异常时回调
 
-### 参数列表
+- 参数列表
+
 |参数名|Android参数类型|iOS参数类型|参数说明|
 |-|-|-|-|
 |deviceInfo|DeviceInfo|DeviceInfo*|控制出现错误对应设备的信息|
