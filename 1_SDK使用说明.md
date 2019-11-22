@@ -28,4 +28,4 @@ import com.boneylink.sxiotsdk.SXIoTSDK;
 
 - [DeviceClient 设备客户端](3_DeviceClient-设备客户端) 用来调用设备通用接口
 
-- [XXXHelper 设备控制工具类](4_XXXHelper-设备控制工具类) 不同的设备可以通过工具类控制设备
+- [设备控制工具类及设备分类](4_设备控制工具类及设备分类) 不同的设备可以通过工具类控制设备
