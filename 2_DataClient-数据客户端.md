@@ -27,7 +27,6 @@
   - [getDeviceById](#getdevicebyid)
   - [getDevices](#getdevices)
   - [getSensorDevList](#getsensordevlist)
-  - [getSensorDevList](#getsensordevlist-1)
   - [getDevListByRoomId](#getdevlistbyroomid)
   - [getSwitchSceneDevList](#getswitchscenedevlist)
   - [getDevListByType](#getdevlistbytype)
@@ -35,8 +34,9 @@
   - [getDevicesByZkId](#getdevicesbyzkid)
   - [updateDevConfig](#updatedevconfig)
   - [addDevToUsuallyUse](#adddevtousuallyuse)
-  - [addDevToUsuallyUse](#adddevtousuallyuse-1)
+  - [removeDevFromUsuallyUse](#removedevfromusuallyuse)
   - [getUsuallyUseDev](#getusuallyusedev)
+  - [addDevice](#adddevice)
   - [removeDevice](#removedevice)
 - [ZigBee红外设备数据接口](#zigbee%e7%ba%a2%e5%a4%96%e8%ae%be%e5%a4%87%e6%95%b0%e6%8d%ae%e6%8e%a5%e5%8f%a3)
   - [getInfraredDevByGatewayId](#getinfrareddevbygatewayid)
@@ -458,22 +458,6 @@
 |List<DeviceInfo>|获取到的具体设备信息列表|
 
 ---
-## getSensorDevList
-> 获取当前家庭的所有传感器设备信息，不区分房间
-
-- 参数列表
-
-|参数名|类型|说明|
-|-|-|-|
-|-|-|-|
-
-- 返回值
-
-|类型|说明|
-|-|-|
-|List<DeviceInfo>|获取到的具体设备信息列表|
-
----
 ## getDevListByRoomId
 > 获取当前房间的所有设备信息，不区分是否传感器
 
@@ -586,7 +570,7 @@
 |-|-|
 
 ---
-## addDevToUsuallyUse
+## removeDevFromUsuallyUse
 > 将设备移出常用设备的列表
 
 - 参数列表
@@ -616,6 +600,22 @@
 |类型|说明|
 |-|-|
 |List<DeviceInfo>|获取到的具体设备信息列表|
+
+---
+## addDevice
+> 添加设备信息
+
+- 参数列表
+
+|参数名|类型|说明|
+|-|-|-|
+|deviceInfo|DeviceInfo|设备对象，需要数据完整|
+
+- 返回值
+
+|类型|说明|
+|-|-|
+|-|-|
 
 ---
 ## removeDevice
