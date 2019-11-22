@@ -619,7 +619,7 @@
 
 ---
 ## removeDevice 删除设备
-> 删除设备，用于普通设备的删除，对于红外设备等特殊设备的删除，需要调用特定接口，见 [removeDevice](3_DeviceClient-设备客户端#removeDevice-删除设备)
+> 删除设备，用于普通设备的删除，对于红外设备等特殊设备的删除，需要调用特定接口，见 [removeDevice](3_DeviceClient-设备客户端#removedevice-在设备层删除设备)
 
 - 参数列表
 
